@@ -1,0 +1,28 @@
+# 文件名: .gitignore
+# 作 者: AI自动生成
+# 创建时间: 2026-11-28
+# 功能描述: rapidocr-website 仓库的 Git 忽略规则
+# 作用域: 全局（仓库根目录）
+# 依赖关系: 无
+
+# 依赖目录与构建产物
+node_modules/
+dist/
+build/
+*.log
+
+# 本地环境与密钥
+.env
+.env.*
+!.env.example
+
+# 编辑器与 IDE 配置
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 临时调试目录
+DEBUG/
+backup/
